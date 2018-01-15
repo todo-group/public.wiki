@@ -3,4 +3,5 @@
 ## プログラミング・開発
 
 * [C++ Coding Rule / C++コーディング規約](CxxCodingRule)
+* [LaTeXコーディング規約](LatexCodingRule)
 * [Git利用ルール](GitUsage)
