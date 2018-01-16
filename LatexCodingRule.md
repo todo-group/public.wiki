@@ -14,6 +14,8 @@
 * メインのPDFファイル, *.aux, *.blg, *.dvi, *.log はバージョン管理の下には置かない
   * XXXX-main.pdfを残しておきたい(or 配布したい)場合には、GitHubのリリースの添付書類とする、Slackでシェアする、など
 * 管理するもの: *.tex, *.bbl, *.bib, 図のファイル, 特殊なスタイルファイル
+* メインファイルと同じディレクトリに、```.gitignore``` を置く
+  * LaTeXディレクトリ用標準.gitignoreファイル: [.gitignore](https://gist.github.com/wistaria/d723ba9290a0afef7ad82b6248543182/raw/.gitignore)
 
 ### latexmk
 * メインファイルと同じディレクトリに、latexmk用の設定ファイル ```.latexmkrc``` を置く
