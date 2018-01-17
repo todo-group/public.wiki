@@ -36,4 +36,4 @@
 
 ### 図
 * 図はJPEGやPNGではなく、EPSあるいはPDFとする
-  * EPSは最近は使わないほうが好ましいようなので，ベクター形式の画像はPDFに統一すると良いと思います.[参考](https://texwiki.texjp.org/?dvipdfmx%2F%E7%94%BB%E5%83%8F%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%93%E3%81%BF#eps) (中西)
+  * EPSは最近は使わないほうが好ましいようです[参考](https://texwiki.texjp.org/?dvipdfmx%2F%E7%94%BB%E5%83%8F%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%93%E3%81%BF#eps) (中西)
