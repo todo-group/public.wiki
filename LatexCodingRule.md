@@ -17,6 +17,7 @@
 * 管理するもの: *.tex, *.bbl, *.bib, 図のファイル, 特殊なスタイルファイル
 * メインファイルと同じディレクトリに、```.gitignore``` を置く
   * LaTeXディレクトリ用標準.gitignoreファイル: [.gitignore](https://gist.github.com/wistaria/d723ba9290a0afef7ad82b6248543182/raw/.gitignore)
+    * texファイルを複数に分けていた場合，main.* 以外にも*.auxファイルなど生成されるので、そちらもignoreする必要があると思います[中西gitignore](https://gist.github.com/ken-nakanishi/fb2c26c76ee31c6df226d499b967204e#file-tex-gitignore)
 
 ### latexmk
 * メインファイルと同じディレクトリに、latexmk用の設定ファイル ```.latexmkrc``` を置く
