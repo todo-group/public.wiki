@@ -30,7 +30,7 @@
   * 二重引用符: ``` ``abc'' ```
   * 一重引用符: ``` `abc' ```
 * 古い記法を使わない(中西)
-  * 例えば~~`\rm{}`~~ -> `\textrm{}`or`\mathrm{}`
+  * 例えば ~~`\rm{}`~~ -> `\textrm{}`or`\mathrm{}`
   * (参考)`\RequirePackage[l2tabu, orthodox]{nag}`と入れておくとコンパイル時に古いTeXコマンドに警告を出せる(中西)
 
 ### 数式
