@@ -41,3 +41,12 @@
 ### 図
 * 図はJPEGやPNGではなく、EPSあるいはPDFとする
   * EPSは最近は使わないほうが好ましいようです[参考](https://texwiki.texjp.org/?dvipdfmx%2F%E7%94%BB%E5%83%8F%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%93%E3%81%BF#eps) (中西)
+
+### 参考文献
+* アブストラクト等で、「参考文献」が不要な場合には、以下のように ```\begingroup``` と ```\endgroup```で囲んで ```\section```コマンドを再定義すればよい
+   ```
+   \begingroup
+   \renewcommand{\section}[2]{}
+   \bibliography{biblist}
+   \endroup
+   ```
