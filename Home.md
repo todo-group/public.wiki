@@ -19,8 +19,11 @@
 
 ## Markov Chain Monte Carlo/マルコフ連鎖モンテカルロ
 
-* A. Sandvik, "Computational Studies of Quantum Spin Systems" [https://aip.scitation.org/doi/abs/10.1063/1.3518900]()
+* A. Sandvik: "Computational Studies of Quantum Spin Systems" [https://aip.scitation.org/doi/abs/10.1063/1.3518900]()
   * Sec.3: Classical Phase Transitions, Monte Carlo Simulations, and Finite-size Scaling
     * 3.1: Mean-field theory of the Ising model
     * 3.2: Monte Carlo simulations of the Ising model
     * 3.3: Finite-size scaling and critical exponents
+* D. A. Levin, Y. Peres, E. L. Wilmer: "Markov Chains and Mixing Time" [https://pages.uoregon.edu/dlevin/MARKOV/]()
+  * Chap. 1-3: basics of MCMC
+  * Chap. 4-7: Markov chain mixing
