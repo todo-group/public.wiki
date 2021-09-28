@@ -17,7 +17,7 @@
 * OpenMP
    * Tim Mattson’s (Intel) "Introduction to OpenMP" (2013) ([YouTube](http://tinyurl.com/OpenMP-Tutorial) / Slides:[PDF](https://www.openmp.org/wp-content/uploads/Intro_To_OpenMP_Mattson.pdf) / Exercise files:[Mattson_OMP_exercises.zip](https://www.openmp.org/wp-content/uploads/Mattson_OMP_exercises.zip))
 
-## Markov Chain Monte Carlo/マルコフ連鎖モンテカルロ
+## Markov Chain Monte Carlo
 
 * まずは手を動かしてみる
   * A. Sandvik: "Computational Studies of Quantum Spin Systems" [https://aip.scitation.org/doi/abs/10.1063/1.3518900]()
