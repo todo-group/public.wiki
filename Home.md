@@ -20,15 +20,15 @@
 ## Markov Chain Monte Carlo
 
 * まずは手を動かしてみる
-  * A. Sandvik: "Computational Studies of Quantum Spin Systems" [https://aip.scitation.org/doi/abs/10.1063/1.3518900]()
+  * A. Sandvik: "Computational Studies of Quantum Spin Systems" [https://aip.scitation.org/doi/abs/10.1063/1.3518900](https://aip.scitation.org/doi/abs/10.1063/1.3518900)
     * Sec.3: Classical Phase Transitions, Monte Carlo Simulations, and Finite-size Scaling
       * 3.1: Mean-field theory of the Ising model
       * 3.2: Monte Carlo simulations of the Ising model
       * 3.3: Finite-size scaling and critical exponents
 * MCMCの理論をもう少しきっちり学ぶ
-  * D. A. Levin, Y. Peres, E. L. Wilmer: "Markov Chains and Mixing Time" [https://pages.uoregon.edu/dlevin/MARKOV/]()
+  * D. A. Levin, Y. Peres, E. L. Wilmer: "Markov Chains and Mixing Time" [https://pages.uoregon.edu/dlevin/MARKOV/](https://pages.uoregon.edu/dlevin/MARKOV/)
     * Chap. 1-3: basics of MCMC
     * Chap. 4-7: Markov chain mixing
 * 網羅的な教科書
-  * D. Landau and K. Binder: "A Guide to Monte Carlo Simulations in Statistical Physics" [https://booklog.jp/item/1/1107074029]()
-  * J. Gubernatis, N. Kawashima, P. Werner: "Quantum Monte Carlo Methods: Algorithms for Lattice Models" [https://booklog.jp/item/1/1107006422]()
+  * D. Landau and K. Binder: "A Guide to Monte Carlo Simulations in Statistical Physics" [https://booklog.jp/item/1/1107074029](https://booklog.jp/item/1/1107074029)
+  * J. Gubernatis, N. Kawashima, P. Werner: "Quantum Monte Carlo Methods: Algorithms for Lattice Models" [https://booklog.jp/item/1/1107006422](https://booklog.jp/item/1/1107006422)
