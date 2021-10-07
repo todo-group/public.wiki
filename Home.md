@@ -32,3 +32,8 @@
 * 網羅的な教科書
   * D. Landau and K. Binder: "A Guide to Monte Carlo Simulations in Statistical Physics" [https://booklog.jp/item/1/1107074029](https://booklog.jp/item/1/1107074029)
   * J. Gubernatis, N. Kawashima, P. Werner: "Quantum Monte Carlo Methods: Algorithms for Lattice Models" [https://booklog.jp/item/1/1107006422](https://booklog.jp/item/1/1107006422)
+
+## Tensor Network
+
+* 西野友年, "テンソルネットワークの基礎と応用　統計物理・量子情報・機械学習" (サイエンス社, 2021) [https://www.kobe-u.ac.jp/info/public-relations/book/2021/06_28.html](https://www.kobe-u.ac.jp/info/public-relations/book/2021/06_28.html)
+* R. Orús, A practical introduction to tensor networks: Matrix product states and projected entangled pair states, Ann. Phys. (Amsterdam) 349, 117 (2014).
