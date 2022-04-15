@@ -12,6 +12,7 @@
 * UNIX全般
   * [The Missing Semester of Your CS Education](https://missing.csail.mit.edu) (English / 日本語 / 中文 / ...)
     * shell, vim, data wrangling, command-line environment, git, debugging and profiling, metaprogramming, security and cryptography, etc
+  * [UNIX入門](https://github.com/cmsi/malive-tutorial/blob/master/introduction/shell.md)
 * MPI (Message Passing Interface)
    * https://mpitutorial.com/tutorials/ (English / 中文)
 * OpenMP
