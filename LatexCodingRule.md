@@ -10,17 +10,17 @@
   * 1行が長くなりすぎると git diff した時にどこが修正されたか分かりにくい
 
 ### バージョン管理(git, subversion)
-* メインのPDFファイル, *.aux, *.blg, *.dvi, *.log はバージョン管理の下には置かない
+* メインのPDFファイル, 一時ファイル(*.aux, *.blg, *.dvi, *.logなど)はバージョン管理の下には置かない
   * XXXX-main.pdfを残しておきたい(or 配布したい)場合には、GitHubのリリースの添付書類とする、Slackでシェアする、など
-* 管理するもの: *.tex, *.bbl, *.bib, 図のファイル, 特殊なスタイルファイル
+* 管理するもの: *.tex, *.bib, 図のファイル, 特殊なスタイルファイル
+  * *.bbl が必要となることもある(arXiv投稿時など)
+  * 古いbblファイルが残っていると不具合の原因となる
 * メインファイルと同じディレクトリに、```.gitignore``` を置く
-  * LaTeXディレクトリ用標準.gitignoreファイル: [.gitignore](https://gist.github.com/wistaria/d723ba9290a0afef7ad82b6248543182/raw/.gitignore)
-    * texファイルを複数に分けていた場合，main.* 以外にも*.auxファイルなど生成されるので、そちらもignoreする必要があると思います[(参考)中西gitignore](https://gist.github.com/ken-nakanishi/fb2c26c76ee31c6df226d499b967204e#file-tex-gitignore)(中西)
+  * LaTeXディレクトリ用標準.gitignoreファイル: [.gitignore](https://raw.githubusercontent.com/github/gitignore/main/TeX.gitignore)
 
 ### latexmk
-* メインファイルと同じディレクトリに、latexmk用の設定ファイル ```.latexmkrc``` あるいは ```latexmkrc``` (ドットなし)を置く
-  * latexmk用標準設定ファイル: [.latexmkrc](https://gist.github.com/wistaria/7fb67578447726d05b76d3a273c6bd65/raw/.latexmkrc)
-* ファイル名が規約通りであれば ```latexmk main.tex``` でコンパイルできるはず
+* メインファイルと同じディレクトリに、latexmk用の設定ファイル ```.latexmkrc``` あるいは ```latexmkrc``` (ドットなし)を置く [参考](https://texwiki.texjp.org/?Latexmk)
+* 使用するlatexの種類に応じて ```latexmk -gg -pdflua main.tex``` (lualatexの場合)のようにしてコンパイルする
 
 ### 一般
 * 頻繁に(少なくともcommit前には必ず)スペルチェックを行う
@@ -28,8 +28,9 @@
   * 二重引用符: ``` ``abc'' ```
   * 一重引用符: ``` `abc' ```
 * 古い記法を使わない
-  * 例えば ~~`{\rm }`~~,~~`\rm{}`~~ -> `\textrm{}`or`\mathrm{}`(中西)
+  * 例えば ~~`{\rm }`~~,~~`\rm{}`~~ -> `\textrm{}`or`\mathrm{}`
   * (参考)`\RequirePackage[l2tabu, orthodox]{nag}`と入れておくとコンパイル時に古いTeXコマンドに警告を出せる
+  * (参考)ChkTeXやLaCheckを使用すると、古い記法やtypoをチェックできる
 
 ### 数式
 * 全ての数式に番号を付ける
@@ -41,10 +42,7 @@
   * EPSは使わない [参考](https://texwiki.texjp.org/?dvipdfmx%2F%E7%94%BB%E5%83%8F%E3%81%AE%E3%81%A8%E3%82%8A%E3%81%93%E3%81%BF#eps)
 
 ### 参考文献
-* アブストラクト等で、「参考文献」が不要な場合には、以下のように ```\begingroup``` と ```\endgroup```で囲んで ```\section```コマンドを再定義すればよい
-   ```
-   \begingroup
-   \renewcommand{\section}[2]{}
-   \bibliography{biblist}
-   \endroup
-   ```
+* アブストラクト等で「参考文献」が不要な場合には、以下のようにすればよい
+ ```latex
+\renewcommand{\refname}{}
+ ```
