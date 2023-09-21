@@ -10,10 +10,10 @@
   * 1行が長くなりすぎると git diff した時にどこが修正されたか分かりにくい
 
 ### バージョン管理(git, subversion)
-* メインのPDFファイル, 一時ファイル(*.aux, *.blg, *.dvi, *.logなど)はバージョン管理の下には置かない
+* メインのPDFファイル, 一時ファイル(\*.aux, \*.blg, \*.dvi, \*.logなど)はバージョン管理の下には置かない
   * XXXX-main.pdfを残しておきたい(or 配布したい)場合には、GitHubのリリースの添付書類とする、Slackでシェアする、など
-* 管理するもの: *.tex, *.bib, 図のファイル, 特殊なスタイルファイル
-  * *.bbl が必要となることもある(arXiv投稿時など)
+* 管理するもの: \*.tex, \*.bib, 図のファイル, 特殊なスタイルファイル
+  * \*.bbl が必要となることもある(arXiv投稿時など)
   * 古いbblファイルが残っていると不具合の原因となる
 * メインファイルと同じディレクトリに、```.gitignore``` を置く
   * LaTeXディレクトリ用標準.gitignoreファイル: [.gitignore](https://raw.githubusercontent.com/github/gitignore/main/TeX.gitignore)
