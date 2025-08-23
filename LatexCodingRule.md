@@ -17,6 +17,8 @@
   * 古いbblファイルが残っていると不具合の原因となる
 * メインファイルと同じディレクトリに、```.gitignore``` を置く
   * LaTeXディレクトリ用標準.gitignoreファイル: [.gitignore](https://raw.githubusercontent.com/github/gitignore/main/TeX.gitignore)
+* 参考: https://github.com/todo-group/latex-template
+  * github actionの例も含まれている
 
 ### latexmk
 * メインファイルと同じディレクトリに、latexmk用の設定ファイル ```.latexmkrc``` あるいは ```latexmkrc``` (ドットなし)を置く [参考](https://texwiki.texjp.org/?Latexmk)
